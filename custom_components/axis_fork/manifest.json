@@ -6,7 +6,7 @@
     "security_safety.cameras",
     "security_safety.doorbells_intercoms"
   ],
-  "codeowners": ["@Kane610"],
+  "codeowners": ["@simonsso"],
   "config_flow": true,
   "connectivity": ["network"],
   "dhcp": [

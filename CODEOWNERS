@@ -235,6 +235,7 @@ AGENTS.md @home-assistant/core
 /homeassistant/components/aws_s3/ @tomasbedrich
 /tests/components/aws_s3/ @tomasbedrich
 /homeassistant/components/axis/ @Kane610
+/custom_components/ @simonsso  
 /tests/components/axis/ @Kane610
 /homeassistant/components/axle_energy/ @Herbertmt978
 /tests/components/axle_energy/ @Herbertmt978
