@@ -1,6 +1,6 @@
 {
-  "domain": "axis",
-  "name": "Axis",
+  "domain": "axis_fork",
+  "name": "Axis Fork",
   "after_dependencies": ["mqtt"],
   "categories": [
     "security_safety.cameras",
@@ -35,6 +35,7 @@
   "iot_class": "local_push",
   "loggers": ["axis"],
   "requirements": ["axis==76"],
+  "version": "0.0.1",
   "ssdp": [
     {
       "manufacturer": "AXIS"

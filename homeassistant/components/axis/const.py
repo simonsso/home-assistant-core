@@ -6,7 +6,7 @@ from homeassistant.const import Platform
 
 LOGGER = logging.getLogger(__package__)
 
-DOMAIN = "axis"
+DOMAIN = "axis_fork"
 
 ATTR_MANUFACTURER = "Axis Communications AB"
 
